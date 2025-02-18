@@ -6,7 +6,7 @@ One day each week, each contributor should do the following:
 
 To triage an issue, search for the label [`status: waiting-for-triage`](https://github.com/spring-projects/spring-security/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22status%3A%20waiting-for-triage%22%20) and follow these steps.
 
-1. If it's something you feel like you cannot triage, assign it to another team member who you feel can.
+If it's something you feel like you cannot triage, assign it to another team member who you feel can.
 
 Otherwise, do the following:
 

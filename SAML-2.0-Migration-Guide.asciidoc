@@ -60,5 +60,4 @@ For applications that require Spring Security SAML Extension’s refreshable met
 
 There are some features that are not yet ported over and there are as yet no plans to do so:
 
-* Refreshable metadata support
 * Artifact binding support
